@@ -38,7 +38,7 @@ const NewsCard = ({
       </div>
       {/* Konten Teks */}
       <div className="p-5">
-        <h3 className="text-lg font-bold mb-2 text-gray-800 group-hover:text-blue-600 transition-colors">
+        <h3 className="text-lg font-bold mb-2 text-gray-800 group-hover:text-yellow-600 transition-colors">
           {title}
         </h3>
         <p className="text-gray-600 text-sm leading-relaxed">{description}</p>
